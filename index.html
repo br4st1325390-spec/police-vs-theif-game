@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Police vs Thief</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <section class="info-card">
+      <h1>Police vs Thief</h1>
+      <p class="subtitle">Beat 10 levels. Save your team and collect gold.</p>
+      <div class="stats">
+        <div class="stat-box">
+          <span class="label">Role</span>
+          <span id="role">Random</span>
+        </div>
+        <div class="stat-box">
+          <span class="label">Level</span>
+          <span id="level">1 / 10</span>
+        </div>
+        <div class="stat-box">
+          <span class="label">Time</span>
+          <span id="time">05:00</span>
+        </div>
+        <div class="stat-box">
+          <span class="label">Gold</span>
+          <span id="gold-progress">0 / 10</span>
+        </div>
+        <div class="stat-box">
+          <span class="label">Free Thieves</span>
+          <span id="free-thieves">4 / 4</span>
+        </div>
+        <div class="stat-box">
+          <span class="label">Jailed</span>
+          <span id="jailed-thieves">0</span>
+        </div>
+        <div class="stat-box">
+          <span class="label">Revive Key</span>
+          <span id="key-status">No</span>
+        </div>
+      </div>
+      <p class="instructions">
+        Move with arrow keys or WASD. At the start of each game, you are randomly chosen to be a thief, a police, or the dog.
+        Police chase thieves and send caught thieves to prison. One police guards the prison.
+        Some thieves help save jailed thieves, and some thieves collect gold. The police also have a dog.
+      </p>
+      <div class="status-message hidden" id="message"></div>
+      <button id="sound-button" type="button">Sound: On</button>
+      <button id="pause-button" type="button">Pause</button>
+      <button id="restart-button" type="button">Start Again</button>
+    </section>
+
+    <section class="arena-wrap">
+      <div class="arena" id="arena">
+        <div class="gold hidden" id="gold" aria-label="Gold"></div>
+        <div class="key hidden" id="key" aria-label="Revive Key"></div>
+        <div class="green-ball hidden" id="green-ball" aria-label="Green Ball"></div>
+        <div class="gold-box hidden" id="gold-box" aria-label="Gold Box"></div>
+        <div class="toy hidden" id="toy-1" aria-label="Toy"></div>
+        <div class="toy hidden" id="toy-2" aria-label="Toy"></div>
+        <div class="toy hidden" id="toy-3" aria-label="Toy"></div>
+        <div class="train hidden" id="train" aria-label="Escape Train">
+          <span class="train-window"></span>
+          <span class="train-window"></span>
+          <span class="train-window"></span>
+          <span class="train-window"></span>
+          <span class="train-window"></span>
+          <span class="train-window"></span>
+          <span class="train-window"></span>
+          <span class="train-window"></span>
+          <span class="train-window"></span>
+          <span class="train-window"></span>
+          <span class="train-window"></span>
+          <span class="train-window"></span>
+        </div>
+        <div class="hide-box" id="hide-box-1" aria-label="Hide Box"></div>
+        <div class="hide-box" id="hide-box-2" aria-label="Hide Box"></div>
+        <div class="hide-box" id="hide-box-3" aria-label="Hide Box"></div>
+        <div class="dog-home" id="dog-home" aria-label="Dog Home">
+          <span class="dog-home-door"></span>
+        </div>
+        <div class="dog" id="dog" aria-label="Police Dog">
+          <span class="dog-shirt"></span>
+        </div>
+        <div class="prison" id="prison" aria-label="Prison">
+          <span class="prison-label">Prison</span>
+        </div>
+      </div>
+      <div class="touch-controls" aria-label="Touch Controls">
+        <button class="touch-button up" type="button" data-key="ArrowUp">Up</button>
+        <button class="touch-button left" type="button" data-key="ArrowLeft">Left</button>
+        <button class="touch-button right" type="button" data-key="ArrowRight">Right</button>
+        <button class="touch-button down" type="button" data-key="ArrowDown">Down</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
